@@ -1,0 +1,24 @@
+# Environment variables
+.env
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# ChromaDB data
+data/chroma/
+
+# Credentials
+credentials.json
+
+# Logs
+*.log
+
+# Personal transaction data
+**/data/transactions.csv
+
+# VS Code settings
+.vscode/
